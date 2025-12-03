@@ -1,0 +1,16 @@
+-- show databases;
+-- create database customer;
+-- use customer;
+-- create table customerinfo( id int,name varchar(50),receiveddate date,location varchar(20),Mobilenumber int );
+-- insert into customerinfo values(1,'Kiran','2025-01-01','Nashik',123456789);
+-- insert into customerinfo values(2,'Gaurav','2025-04-02','Pune',123456788);
+-- insert into customerinfo values(3,'Yash','2025-03-03','Wadali',123456787);
+-- insert into customerinfo values(4,'Sai','2025-06-04','Mumbai',123456786);
+-- insert into customerinfo values(5,'Viz','2025-04-05','Chandwad',123456785);
+-- select * from customerinfo ;
+-- select * from customerinfo where location='Pune';
+-- select * from customerinfo where name='Sai';
+-- select * from customerinfo where location like '%k';
+-- select * from customerinfo;
+-- select * from customerinfo where location is  not null;
+-- select * from customerinfo where receiveddate between '2025-02-01'  and '2025-05-30';
